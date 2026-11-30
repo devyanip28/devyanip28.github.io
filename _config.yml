@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Devyani Pande"
   pronouns         : # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  location         : "Bengaluru, India"
+  employer         : "National Law School of India University, Benglauru"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "devyani.pande@nls.ac.in" 
 
   # Academic websites
   academia         : # URL
